@@ -27,4 +27,4 @@ class TwitchBot:
         self.irc.connect(("irc.chat.twitch.tv", 6677))
 
         #authenticate
-        self.irc
+        self.irc.send
